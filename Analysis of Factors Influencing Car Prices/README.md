@@ -74,7 +74,4 @@ Conclusion
 
 The analysis and model demonstrate the significant impact of physical dimensions and engine characteristics on the pricing of cars in the Geely Auto dataset. For further improvements, additional features and different types of models could be explored.
 
-Contact
--------
 
-For any additional questions or contributions to this project, please reach out via GitHub issues or pull requests.
